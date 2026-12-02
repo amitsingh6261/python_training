@@ -1,0 +1,38 @@
+print(a[::]) =all data
+print(a[0:6:1])==start:stop-1:step
+
+TUPLE:
+it is a collection of same plus different different data type value
+1. it is immutable or unchangeble in nature
+2. it is a also a constructor.
+3.it is same as list in term of order indexing and allow duplicate element.
+4. ref_var_name(value1,value2.....n)
+
+
+PAKING IN TUPLE :
+the process os assigning value to a tuple is known as packing. pss multiple values to 
+a single variable(*args).
+exp.
+reference=(value1,value2.....)
+
+
+UNPAKING IN TUPLE
+to extract the values of th tuple in to a singal variable is called unpaking.
+(value1,value2...)=reference name
+
+NOTE: the number of variable must match the number of value in the tuple, if not
+you must use an asterisk to collect the remaining value as a list.
+(value1,value2,*value3)=ref_var_name
+
+
+
+HW
+1.aplly all lisy method in tuple
+2.count duplicate data in TUPLE
+3.find max/min in tuple without using number function
+4, what is pvm
+5. what is id()
+6.aplly slicing in given data-
+a=["a","b","c","d","e"]
+7. identity operator apply on list/tuple
+8. membership operator apply on tuple
