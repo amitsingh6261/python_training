@@ -1,0 +1,42 @@
+STRING :-
+it is a collection of alphabet, number and special character.
+1. it is order in nature it default index start with 0.
+2. it is a immutable in nature or unchangable in nature.
+3. it is a like a array in pyhton.
+4. python does not support char data type singla char value is also string in python.
+5. it always define in duble quotes.
+6. it is belong to wrapper class-<class:str>.
+7. for multiline string we can use triple quotes or single quote 3 time.
+
+
+string function/method:-
+
+1.upper() :- to convert any string in upper case.
+
+2. lower() :- to convert any string in lower case.
+
+3. capitalize():- capitalize only the very first character.
+
+4. title() :- capitalize the first letter of every word.
+
+5. swapcase() :- inverts uppercase to lower case and vice versa.
+
+6. strip() :- remove left+right whitespace.
+
+7. replace():- replace old string with new string.
+syntax: refname=strname.replace(oldstring,newstrig,count)
+there count parameter is optional.
+
+8. split() :- for split the string at specified position.
+syntax  return list=strname.split(position).
+
+9. join() :- joins element of an iterable into a single string.
+synax: separator.join(iterable)
+ex: words=["python", "is", "easy"]
+print("-".loin(words))
+
+10. find() :- return the index of the first occurance of a substring.
+return -1 if the substring is not found.
+syntax: string_name.find(substring)
+ex: text="learn pyhton"
+print(text.find("python))
