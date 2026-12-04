@@ -1,0 +1,85 @@
+LIST COMPREHENSION
+it  is  a short & simple way to creat a new list from an existing list. instead of 
+wrinting a for loop we can write the entire logic in a single line.
+syntax
+newlist=[expression for item in iterable if condition]
+
+
+
+SET
+it is a collection of multiple value.
+-> its belong to wrapper class <class:set>
+-> set ir=e also a constructor in pyhton  set().
+-> its mutable in nature.
+-> its unordered in nature.
+-> its use in hash table.
+-> set is a colection of unique data. not allow duplicate element.
+syntax
+referencename={value1, value2,......}
+
+
+
+SET METHOD
+1. add()
+to add new element in existing set.
+syntax setname.add(newdata)
+
+2. pop()
+not preferable in case of set because set is unordered so which element is pop we never know.
+syntax  setname.pop()
+
+3. remove()
+remove the specified element from existing set, if element is not found this function
+will generate an exception "keterro".
+syntax   setname.remove(value)
+
+4. discard()
+remove the specified element from existing set, if element is found this function will not
+generate an exception.
+syntax   setname.discard(value)
+
+5. clear()
+for clear/remove all data but structure not remove.
+syntax  setname.clear()
+
+6. difference()
+it function show the unique element of first specified set(base set).
+exp. s3=s1.difference(s2)
+or
+exp. s3=s1-s2
+
+7. intersection()
+it function show the common element if both specified set.
+exp s3=s1.intersection(s2)
+or
+s3=s1 & s2
+
+8. union()
+combine 2 set element and store in 3rd set but duplicate element add one time.
+exp.  s3=s1.union(s2)
+or
+exp.  s3=s1 | s2
+
+9. update()
+for update an existing set by another set.
+exp.
+set1.update(set2)
+
+
+DICTIONARY
+its a collection of similar+diffent- diffent data type valaue.
+it store data in key+value pair formate.
+key data type can be integer or string.
+key value must be unique.
+its belong to wrapper class  <class:dict>
+dictionary is oedered colection of element.
+its mutable or changeble in nature.
+syntax
+ref_var_name={"key1":value,"key2":value.....}
+
+douple qutoes use only in case of string datatype.
+
+copy(): return a shallow copy of original dic. if changes in old dic, new\copy dic will 
+not affect by this.
+syntax
+referencename=dictname.copy()
