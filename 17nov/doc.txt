@@ -1,0 +1,51 @@
+NESTED DICTIONARY
+dictionary inside dictionary is called nested dictionary
+
+
+deepcopy()
+its a mothod create a completly independent copy of orginal object including all nested 
+element chnages made to deep_copied do not affect the original list a.
+slower as compare to  copy.
+more memory overhead require.
+
+
+shallow copy
+a shallow copy create a new object but retains reference to the object contained within
+the original. it only copyes the top lavel sturcture without duplicating nested element.
+changes made to a copy of an object do reflet in the original object. in python,
+this is implemented using the "copy.copy()" function.
+faster as compare to deepcopy.
+less memory overhead require.
+
+
+FUNCTION
+
+user define function:-
+
+1. no return type no auguments list.
+#function defination
+syntax def function_name():
+  write logic
+# function calling
+function_name()
+
+2. no return type with argument list
+sntax  function_name(argslist):
+   write logic
+ #function calling
+ function_name(argslist)  
+
+ 3. with return type no argument list
+sntax  function_name(argslist):
+   write logic
+   return(value/expression)
+ #function calling
+ function_name() 
+
+ right to left shift
+ invalid declaration of default argument
+ 1. def add(a=11,b,c=12):
+ 2. def add(a=11,b=12,c):
+ 3. def add(a,b=12,c):
+ 4. def add(a=13,b,c):
+ 
