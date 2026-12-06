@@ -1,0 +1,25 @@
+MODULE IN PYHTON
+a module is simply a pyhton file containing pyhton code, inside module file we can define 
+function,classes adb variable that can be used in other pyhton program. module file name
+extension is ".py"
+
+this module file is acess on other file using
+1. ikmport keyword
+2. as keyword for remaining a module
+3. from kewword
+
+NOTE 
+when we create module file and call it in program it will generate a folder  "--pychache--"
+inside this folder all the module file is store.
+folder name " modulename.cypthon.version.pyc ".
+
+
+INTERNAL URL
+postgresql://globalfriendsfinderdb_sq4n_user:4AZQ8NuToKe83afsT1RFeUv9Z3iypZyB@dpg-dc3oglmq1p3s73bri260-a/global_friends_finder_db
+
+EXTERNAL URL
+postgresql://globalfriendsfinderdb_sq4n_user:4AZQ8NuToKe83afsT1RFeUv9Z3iypZyB@dpg-dc3oglmq1p3s73bri260-a.singapore-postgres.render.com/global_friends_finder_db
+
+
+project link
+https://minor-project-80a7.onrender.com?utm_source=chatgpt.com
