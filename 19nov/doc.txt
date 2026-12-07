@@ -1,0 +1,52 @@
+FILE HANDLING IN PYHTON:
+
+bu using file handling we can store data in form of file. this file can be maintain at
+any location of your system(drive).
+
+for file handling pyhton provide library function:-
+1.open:-  by this function we can create a new file or open existing file.
+syntax:
+fileppointer=open("path",mode)
+file mode
+w- for write
+r- for read
+a- for append
+
+2. write:- for writting content from a file.
+syntax:
+return str=filepointer.read(length)
+
+ read use with or without passing parameter .
+here we can pass length of character in number.
+
+3. colse:- for closing an open file.
+syntax:
+filepointer.close()
+=====================================================================================
+
+difference between close function and closed property
+
+close():- close is a function for close an file.
+
+closed:- its an argument/property which is used to check whether the file closed or not.
+=======================================================================================
+
+5.readline():- this function read only single str=filepointer.readline()
+
+6. readlines():- this function real all content of specified file. tis function return 
+a list containing each line as list data/item.
+return str=filepointer.readlines()
+
+7. writelines():- its used to write list data in a file.
+return int=filepointer.writelines([list])
+=======================================================================================
+
+OS MODULE
+import OS
+1. os.path.exists("filename"):- for chrck file exists or not on specified path.
+
+2. os.remove():- for remove a file.
+os.remove("filename")
+
+3. os.rmdir():- for remove folder.
+os.rmdir("foldername")
