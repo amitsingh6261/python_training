@@ -1,0 +1,37 @@
+EXCEPTION HANDLING IN PYHTON
+
+error and EXCEPTION can lead to program failure or unexpected behaviour, here pyhton 
+comes with a set of tools to manage exception.
+both error and exception occurs during the execution og program.
+
+we can handle exception by using try and except block.
+
+try- inside the try bloxk we can write any statement or business logic.
+
+except- if the code contain any exception it will catch by excet block.
+
+else- if code not contain any exception than else block will be executed.(optional block)
+
+finally- this block executes tha code always.(optional block)
+
+syntax -
+try:
+ # statement or logic
+except <exceptionname>:
+ # statement
+else: #optional block
+ # statement or logic
+finally: # optional block
+ # statement
+==========================================================
+
+ type of exception classes
+
+ 1. ZerodDivisionError:- this occurs when any num is divided by name.
+
+ 2. NmaeError:- this is occurs when reference/variable is undefined.
+
+ 3. IndexError:- this is occurs when index is out of range.
+
+ 4. KeyError:- this is occurs when index/key is not available in iven collection
+
