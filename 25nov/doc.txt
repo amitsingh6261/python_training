@@ -1,0 +1,19 @@
+THEORY QUESTION
+
+abstract class and class difference
+object and class
+data abstraction and data encapsulation
+function overloading @despatch
+abs,ABC,abstractmethod
+__init__(), __del__()
+======================================================================================
+
+HTML  - :
+
+hyper- link and connected
+text- document
+markup- tag or code
+it is design language used to design  web pages
+it is error free language
+its pag run on any browser
+it is esily intigrated with any programming language like java. python etc.
