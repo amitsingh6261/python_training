@@ -1,0 +1,17 @@
+CSS BOX MODEL
+
+it is acollection of boxes that wraps around every html element.
+when we are talking about template it design with  <div> teg.
+which include following properties-
+border, paddong, margin and insode padding we maintain content.
+
+|-------|
+|margin |
+|-------|
+|border |
+|-------|
+|padding|
+|-------|
+|content|
+|-------|
+
