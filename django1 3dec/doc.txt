@@ -1,0 +1,64 @@
+MVT (MODEL VIEW TEMPLATE)
+
+model-> its manage our database table.
+view-> its for writing business logic(coding).
+template-> its manage html pages(designing)
+
+
+setting.py file:-
+it is responsible for write all global code like database connectivity, installed app,
+media url, middle ware static file, session management
+
+url.py:-
+it show path of wab application. inside this file we can write routes(path)
+it call the funciton of views.py file.
+
+views.py:-
+inside this file we can write logics in form of function. this file created by user 
+inside tha main app folder.
+
+manage.py file:-
+it check tha cinfigartion of pythoin and django it is main file used to interact with
+your project from the command line utility, wecan manage several command--
+
+1. python manage.py runserver:- run project
+
+2. python manage.py makemigrations appname:- it create a migration folder inside your
+main app inside this folder all table created in form of class
+
+3. python manage.py migrate:- this commnd create table inside your database
+
+model.py:-
+ it represent the model of the web applicationin t he form of classes, it 
+contain no logic only include table structure
+
+init.py:-
+its an empty python file i0t is called when the pakage of one of its module is imported.
+
+wsgi.py:-
+it stand for web server gateway interface, this is use for deploying the project in 'wsgi'.
+it help communication between your djnago application and web server.
+
+Asgi.py:-
+it stands for asynchronous server gateway interface, use for deploying your project to  
+the web server in asynchronous way.
+
+
+difference between application and project:-
+
+project is a collection of application, inside the project w ecan design application 
+as per our project requirment.
+
+application ia collection of module or form which is design as per project need
+
+working flow of djangoi application:-
+diagram:-
+
+
+1. install mysql connecter in cmd:-
+install mysql-connector-python
+
+2. install mysql client:-
+pip install mysqlclient.
+
+
