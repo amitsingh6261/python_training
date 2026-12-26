@@ -1,0 +1,64 @@
+variable in python
+pyhton variable is also called container. it is a reserve memory block which is capable to hold some data.
+variable start with alphabet or '_' sigh.
+variable can not same as reserve word or key word.
+no white spaces is allowed in variable declaration.
+variable name can be a combination of alphabet, number and symbol "_".
+
+
+data type in pyhton demo 6
+
+number type
+   (i) int <class:int>
+    ii. float <class"float>
+    iii. complex <class:complex>
+
+2. string type
+ 
+i. str <class:str>
+
+3. Boolean type
+i. bool <class:bool>
+
+4. sequence type
+i. list  <class:list>
+ii. tuple <class:tuple>
+iii. set <class:set>
+iv. dictionary <class"dic>
+
+5. none type
+i. none <class:nonetype>
+
+
+operators
+it is a symbol used for any calculation and passing condition in a program
+types:
+
+Arithmetic: -,+,\,%,* demo 4
+additional: demo 5
+expontiation operator
+floor division operator
+
+
+type() :- it is a libraly function of pyhton it return data type of given reference
+
+syntax:- returns datatype=type(reference_name)
+
+input() :- demo 8,7
+it is predefine function used to take input from user at run time{dynamicly}
+return type is always string formate
+syntax :- return string=input("statement)
+
+type casting:-  demo 9,10
+it is mechanism by which we can convert one data type to another data type for the type casting python provide function
+int() :- string to int or float to int
+float :- int to float
+str :- string to int/float
+
+Assignment operator demo11
+to assign or store value
++=,-+,*=,%=,**=,//=
+
+
+1 avg of 3 int num
+2 total and per of 5 sub marks
